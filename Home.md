@@ -10,3 +10,8 @@ Looking through the application code in services, most of the code seemed to be 
 * **Notifications** (notification/lib/alert.spec.js) - Allow alerts to be sent.  
 
 Update the simulator - We will need a fork of sps-tools with updated simulator code.
+
+### Telemetry
+Not much to this.  It takes in a message, and adds attributes with temperatures converted and/or times in UTC.
+I removed the temp conversion, since we always transmit Celsius.
+I'll change these tests to look like controller messages with fans and call it done for now.
